@@ -1,0 +1,7 @@
+*.exe
+*.o
+*.out
+an_lexico2
+*.mp4
+.vscode/
+.DS_Store

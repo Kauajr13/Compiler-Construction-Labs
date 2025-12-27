@@ -1,0 +1,14 @@
+program exemplo;
+var
+   a, b, resultado: integer;
+
+begin
+   a := 10;
+   b := 20;
+   resultado := a + b;
+
+   if resultado > 25 then
+      resultado := resultado - 5;
+
+   (* Este é um comentário *)
+end.
